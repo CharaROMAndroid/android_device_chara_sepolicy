@@ -13,3 +13,6 @@ system_internal_prop(recovery_update_prop)
 
 # SurfaceFlinger
 system_internal_prop(surfaceflinger_idle_timer_prop)
+
+# Keychords
+system_restricted_prop(exported_keychords_prop);
