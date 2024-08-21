@@ -77,3 +77,6 @@ vendor.usb.uvc.payload_transfer_size   u:object_r:usb_uvc_config_prop:s0
 # SurfaceFlinger
 ro.surface_flinger.refresh_rate_overlay_node u:object_r:surfaceflinger_prop:s0 exact string
 sys.surface_flinger.idle_timer_disabled u:object_r:surfaceflinger_idle_timer_prop:s0 exact bool
+
+# Boot animation
+persist.sys.bootanimation_style        u:object_r:bootanim_system_prop:s0 exact int
