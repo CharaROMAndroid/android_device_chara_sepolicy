@@ -19,3 +19,6 @@ system_restricted_prop(trust_restrict_usb_prop);
 
 # Native debugging compatibility (Settings toggle, init applies yama ptrace_scope)
 system_restricted_prop(native_debug_prop)
+
+# Only Settings (or init for persistence) may write this exact control.
+neverallow { domain -init -system_app } chararom_fp_navigation_prop:property_service set;

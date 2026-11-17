@@ -93,3 +93,5 @@ persist.sys.bootanimation_style        u:object_r:bootanim_system_prop:s0 exact 
 
 # Native debugging compatibility
 persist.native_debug                   u:object_r:native_debug_prop:s0 exact bool
+
+persist.sys.chararom.fp_nav u:object_r:chararom_fp_navigation_prop:s0 exact bool

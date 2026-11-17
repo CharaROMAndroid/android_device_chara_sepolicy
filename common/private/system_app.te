@@ -40,3 +40,6 @@ set_prop(system_app, bootanim_system_prop)
 
 # Native debugging compatibility toggle
 set_prop(system_app, native_debug_prop)
+
+# Device-wide fingerprint navigation preference, owned by the platform.
+set_prop(system_app, chararom_fp_navigation_prop)

@@ -6,3 +6,6 @@ system_vendor_config_prop(usb_uvc_config_prop)
 
 # xtra-daemon control
 system_restricted_prop(xtra_control_prop)
+
+# Stable platform-owned control read by the vendor fingerprint HAL.
+system_public_prop(chararom_fp_navigation_prop)

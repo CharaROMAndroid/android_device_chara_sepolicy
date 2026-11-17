@@ -1,2 +1,5 @@
 # FM Radio app
 get_prop(system_app, vendor_fm_radio_app_prop)
+
+# CharaTweaks runs inside the system-UID Settings package.
+get_prop(system_app, vendor_fp_navigation_capability_prop)
