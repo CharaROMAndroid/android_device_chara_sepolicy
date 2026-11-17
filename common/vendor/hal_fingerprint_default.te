@@ -1,0 +1,3 @@
+# Read the opt-in and live switch without restarting authentication.
+get_prop(hal_fingerprint_default, chararom_fp_navigation_prop)
+get_prop(hal_fingerprint_default, vendor_fp_navigation_capability_prop)
