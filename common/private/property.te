@@ -11,7 +11,6 @@ system_internal_prop(custom_version_prop)
 # Recovery update
 system_internal_prop(recovery_update_prop)
 
-<<<<<<< HEAD
 # Keychords
 system_restricted_prop(exported_keychords_prop);
 
@@ -23,7 +22,6 @@ system_restricted_prop(native_debug_prop)
 
 # Only Settings (or init for persistence) may write this exact control.
 neverallow { domain -init -system_app } chararom_fp_navigation_prop:property_service set;
-=======
+
 # SurfaceFlinger
 system_internal_prop(surfaceflinger_idle_timer_prop)
->>>>>>> b923e40 (sepolicy: Label SurfaceFlinger idle timer prop)
